@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Aman.
 - 👀 Competitive programming enthusiastic
 - 🌱 I’m currently working C++ /Java.
-- 📫 Email me - 26.amanjangra@gmail.com
+- 📫 Email me - 26.amannjangra@gmail.com
 
 <!---
 aman-jangra26/aman-jangra26 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
